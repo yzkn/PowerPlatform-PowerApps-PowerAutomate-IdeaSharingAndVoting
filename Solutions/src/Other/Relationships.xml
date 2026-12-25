@@ -1,0 +1,24 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<EntityRelationships xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <EntityRelationship Name="business_unit_ya_favorite" />
+  <EntityRelationship Name="business_unit_ya_idea" />
+  <EntityRelationship Name="business_unit_ya_tag" />
+  <EntityRelationship Name="lk_ya_favorite_createdby" />
+  <EntityRelationship Name="lk_ya_favorite_modifiedby" />
+  <EntityRelationship Name="lk_ya_idea_createdby" />
+  <EntityRelationship Name="lk_ya_idea_modifiedby" />
+  <EntityRelationship Name="lk_ya_tag_createdby" />
+  <EntityRelationship Name="lk_ya_tag_modifiedby" />
+  <EntityRelationship Name="owner_ya_favorite" />
+  <EntityRelationship Name="owner_ya_idea" />
+  <EntityRelationship Name="owner_ya_tag" />
+  <EntityRelationship Name="team_ya_favorite" />
+  <EntityRelationship Name="team_ya_idea" />
+  <EntityRelationship Name="team_ya_tag" />
+  <EntityRelationship Name="user_ya_favorite" />
+  <EntityRelationship Name="user_ya_idea" />
+  <EntityRelationship Name="user_ya_tag" />
+  <EntityRelationship Name="ya_Favorite_SystemUser_SystemUser" />
+  <EntityRelationship Name="ya_Favorite_ya_Idea_ya_Idea" />
+  <EntityRelationship Name="ya_Tag_ya_Idea_ya_Idea" />
+</EntityRelationships>
